@@ -1,17 +1,17 @@
 {
   "inter_splash": {
-    "id": "ca-app-pub-7988764211742191/9278112800",
+    "id": "ca-app-pub-9405071173323068/3998422813",
     "isEnable": true,
     "enable_ua_check": false
   },
   "banner_splash": {
-    "id": "ca-app-pub-7988764211742191/3610853154",
+    "id": "ca-app-pub-9405071173323068/9393560586",
     "isEnable": true,
     "reloadIntervalSeconds": 30,
     "enable_ua_check": false
   },
   "native_language": {
-    "id": "ca-app-pub-7988764211742191/7965031139",
+    "id": "ca-app-pub-9405071173323068/6433014460",
     "isEnable": true,
     "colorCTA": "default",
     "heightCTA": 45,
@@ -25,7 +25,7 @@
     "enable_ua_check": false
   },
   "native_language_click": {
-    "id": "ca-app-pub-7988764211742191/9984689819",
+    "id": "ca-app-pub-9405071173323068/6831188457",
     "isEnable": true,
     "colorCTA": "default",
     "heightCTA": 45,
@@ -39,7 +39,7 @@
     "enable_ua_check": false
   },
   "native_onboarding_fullscreen12": {
-    "id": "ca-app-pub-7988764211742191/5338867792",
+    "id": "ca-app-pub-9405071173323068/4205025113",
     "isEnable": true,
     "colorCTA": "default",
     "heightCTA": 45,
@@ -53,7 +53,7 @@
     "enable_ua_check": true
   },
   "native_onboarding_fullscreen23": {
-    "id": "ca-app-pub-7988764211742191/4025786125",
+    "id": "ca-app-pub-9405071173323068/6204502493",
     "isEnable": true,
     "colorCTA": "default",
     "heightCTA": 45,
@@ -67,12 +67,12 @@
     "enable_ua_check": true
   },
   "inter_home": {
-    "id": "ca-app-pub-7988764211742191/1200312230",
+    "id": "ca-app-pub-9405071173323068/8726724052",
     "isEnable": true,
     "enable_ua_check": false
   },
   "native_onboarding_page4": {
-    "id": "ca-app-pub-7988764211742191/7002951607",
+    "id": "ca-app-pub-9405071173323068/3965351969",
     "isEnable": true,
     "colorCTA": "default",
     "heightCTA": 45,
@@ -86,13 +86,13 @@
     "enable_ua_check": false
   },
   "banner_all": {
-    "id": "ca-app-pub-7988764211742191/6160643221",
+    "id": "ca-app-pub-9405071173323068/8088429803",
     "isEnable": true,
     "reloadIntervalSeconds": 30,
     "enable_ua_check": false
   },
   "native_welcome_back": {
-    "id": "ca-app-pub-7988764211742191/7339556621",
+    "id": "ca-app-pub-9405071173323068/9209939787",
     "isEnable": true,
     "colorCTA": "default",
     "heightCTA": 45,
@@ -106,28 +106,28 @@
     "enable_ua_check": false
   },
   "inter_welcome_back": {
-    "id": "ca-app-pub-7988764211742191/6026474959",
+    "id": "ca-app-pub-9405071173323068/2864023288",
     "isEnable": true,
     "enable_ua_check": false
   },
   "inter_back": {
-    "id": "ca-app-pub-7988764211742191/8887230563",
+    "id": "ca-app-pub-9405071173323068/1139878079",
     "isEnable": true,
     "enable_ua_check": false
   },
   "banner_chat": {
-    "id": "ca-app-pub-7988764211742191/4847561550",
+    "id": "ca-app-pub-9405071173323068/2261388059",
     "isEnable": true,
     "reloadIntervalSeconds": 30,
     "enable_ua_check": false
   },
   "reward_checkin": {
-    "id": "ca-app-pub-7988764211742191/2712704456",
+    "id": "ca-app-pub-9405071173323068/7733206584",
     "isEnable": true,
     "enable_ua_check": false
   },
   "reward_addcoin": {
-    "id": "ca-app-pub-7988764211742191/3534479888",
+    "id": "ca-app-pub-9405071173323068/1339188624",
     "isEnable": true,
     "enable_ua_check": false
   }

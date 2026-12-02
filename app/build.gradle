@@ -81,7 +81,7 @@ android {
 
         release {
             buildConfigField "String", "email_feedback", "\"longtq@fireants.vn\""
-            manifestPlaceholders = [app_id: "ca-app-pub-7988764211742191~6344476054"]
+            manifestPlaceholders = [app_id: "ca-app-pub-9405071173323068~4655693084"]
             buildConfigField "Boolean", "build_debug", "false"
             buildConfigField(BOOLEAN, DEV_MODE, FALSE)
             shrinkResources true
